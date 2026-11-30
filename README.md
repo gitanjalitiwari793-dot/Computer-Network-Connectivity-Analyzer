@@ -2,9 +2,6 @@
 Computer Network Connectivity Analyzer using Graph, Adjacency Matrix, BFS and DFS.
 
 Project By: Gitanjali Kumari
-Roll Number: 25EACCS106
-College: Arya College of Engineering
-Branch: Computer Science and Engineering
 
 About the Project::
 The Computer Network Connectivity Analyzer is a Data Structures and Algorithms based project developed using C .
