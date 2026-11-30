@@ -3,16 +3,16 @@
 Computer Network Connectivity Using BFS and DFS in C
 
 1. Aim
-2. 
+
 To implement Breadth First Search (BFS) and Depth First Search (DFS) algorithms using a graph and check whether a computer network is connected or not.
 
-3. Requirements
+2. Requirements
 Hardware Requirements:Computer or Laptop
 Software Requirements:C Compiler (GCC)
 VS Code / Code::Blocks
 GitHub
 
-5. Concepts Used
+3. Concepts Used
 Graph: Represents computers as vertices and connections as edges.
 
 Adjacency Matrix: A 2D array used to represent connections between computers.
@@ -30,7 +30,7 @@ Visited Array: Keeps track of already visited computers.
 Network Connectivity: Checks whether all computers are connected directly or indirectly.
 
 
-6. Working with Example
+4. Working with Example
     Example Input:
 
 Enter number of computers: 4 
